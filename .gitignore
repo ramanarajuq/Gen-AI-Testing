@@ -1,2 +1,16 @@
 .env
 *.env
+
+.venv/
+venv
+
+dist/
+build/
+*.egg-info/
+
+.vscode/
+.venv/
+.env
+__pycache__/
+*.pyc
+vectorstore/
